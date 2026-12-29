@@ -1,0 +1,7 @@
+node_modules
+dist
+.DS_Store
+# Sicherungen enthalten Gesundheitsdaten und gehören nie ins Repository
+trainingstagebuch-*.json
+pruefbogen.html
+.claude
